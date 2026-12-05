@@ -473,7 +473,7 @@ export default function LegendsHomePage() {
           </div>
 
           <p className="mt-8 text-xs text-zinc-500">
-            © {new Date().getFullYear()} Legends Baseball &amp; Softball • Polk
+            © 2026 Legends Baseball &amp; Softball • Polk
             County, FL
           </p>
         </div>
